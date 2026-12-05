@@ -2,7 +2,7 @@
 
 Aplikasi SwiftUI terpisah ini mengamati fix yang dikirim Core Location ke aplikasi di foreground. Satu sesi **Tiga siklus** meliputi baseline fisik, jendela sebelum set, observasi simulasi, dan pemulihan setelah clear. Set dan clear dijalankan operator di GeoBridge. Perekam hanya menandai waktunya. Rekaman dan ekspor disimpan pada iPhone.
 
-Implementasi mengikuti [rencana diagnostik](../reports/location-audit/07-DIAGNOSTIC-TEST-PLAN.md). Proyek memakai framework sistem dan tidak membutuhkan paket eksternal.
+Implementasi mengikuti [rencana diagnostik](docs/07-DIAGNOSTIC-TEST-PLAN.md). Proyek memakai framework sistem dan tidak membutuhkan paket eksternal.
 
 ## Pasang dari Xcode
 
